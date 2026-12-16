@@ -67,9 +67,13 @@ const PageTemplate: FC<PageProps> = ({
         <meta content="summary_large_image" name="twitter:card" />
         <meta content={metaDescription} property="og:image:alt" />
       </Head>
-      <AnnouncementBar>
+      {/* <AnnouncementBar>
         <strong>NOW OPEN!</strong>
         <br /> 7575 Norman Rockwell Ln, Suite 120 | 702.395.3349
+        </AnnouncementBar> */}
+      <AnnouncementBar>
+        <strong>WE ARE CLOSING!</strong>
+        <br /> Sunday, December 20, 2026
       </AnnouncementBar>
       <Navigation links={navigationLinks} />
       <main className={`${styles.PageTemplate} ${className}`}>{children}</main>
